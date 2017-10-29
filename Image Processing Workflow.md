@@ -9,14 +9,14 @@ images.
 **The basic steps are as follows:**
 
 1. Decide on how you’ll deal with hot pixels (`Bad Pixel Mapping`  vs. `Dark subtraction`).
-* Prepare and apply any sets of darks, flats or bias frames to remove hot pixels, vignetting, etc.
-* Convert RAW images into color via Demosaic and square-up your pixels
-* Normalize the images
-* Grading and Removing Frames
-* Stack the images (Align and Combine)
-* Crop the image to clean it up
-* (color only) Remove skyglow hue
-* Stretch the image (Levels, DDP, etc)
+2. Prepare and apply any sets of darks, flats or bias frames to remove hot pixels, vignetting, etc.
+3. Convert RAW images into color via Demosaic and square-up your pixels
+4. Normalize the images
+5. Grading and Removing Frames
+6. Stack the images (Align and Combine)
+7. Crop the image to clean it up
+8. (color only) Remove skyglow hue
+9. Stretch the image (Levels, DDP, etc)
 
 
 # 1. Decide on how you’ll deal with hot pixels
@@ -26,8 +26,9 @@ I decided to go with `Bad Pixel Mapping` because:
   * hot pixels are removed effectively with no noise being injected.
   * I can use the same "master dark" from night to night and from exposure duration to exposure duration just by adjusting the slider and making new maps as needed
 
-[See How To Make A Bad Pixel Map](See How To Make A Bad Pixel Map)
+[See How To Make A Bad Pixel Map](How To Make A Bad Pixel Map)
 
+[See How To Make A Bad Pixel Map](How-To-Make-A-Bad-Pixel-Map)
 
 # 2. Prepare and apply any sets of ~~darks~~, flats or bias frames to remove hot pixels, vignetting, etc.
 
