@@ -32,8 +32,10 @@ I decided to go with `Bad Pixel Mapping` because:
 
 # 2. Prepare and apply calibration frames
 
-Prepare and apply any sets of ~~darks~~, flats or bias frames to remove hot pixels, vignetting, etc.
+Prepare and apply ~~darks~~, flats and bias frames to remove hot pixels, vignetting, etc.
 
+* see [How To Take Flats](How-To-Take-Flats)
+* see [How To Take Bias Frames](How-To-Take-Bias-Frames)
 
 # 3. Convert RAW images
 
