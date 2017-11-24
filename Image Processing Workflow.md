@@ -8,62 +8,54 @@ images.
 
 **The basic steps are as follows:**
 
-1. How to deal with hot pixels - Decide on how you’ll deal with hot pixels (Bad Pixel Mapping  vs. Dark subtraction).
-2. Prepare and apply calibration frames - Prepare and apply any sets of darks, flats or bias frames to remove hot pixels, vignetting, etc.
-3. Convert RAW images - Convert RAW images into color via Demosaic and square-up your pixels
-4. Normalize the images
+1. Prepare and apply calibration frames - Prepare and apply any sets of darks, flats or bias frames to remove hot pixels, vignetting, etc.
+2. Convert RAW images - Convert RAW images into color via Demosaic and square-up your pixels
+3. Normalize the images
 5. Grading and Removing Frames
-6. Stack the images (Align and Combine)
+4. Stack the images (Align and Combine)
 7. Crop the image to clean it up
-8. Remove skyglow hue
-9. Stretch the image (Levels, DDP, etc)
+5. Remove skyglow hue
+6. Stretch the image (Levels, DDP, etc)
 
 
-# 1. How to deal with hot pixels
 
-Decide on how you’ll deal with hot pixels.
+# 1. Prepare and apply calibration frames
 
-I decided to go with `Bad Pixel Mapping` because:
+Prepare and apply ~~darks~~`BPM`, `flats` and `bias` frames to remove hot pixels, vignetting, etc.
 
-  * hot pixels are removed effectively with no noise being injected.
-  * I can use the same "master dark" from night to night and from exposure duration to exposure duration just by adjusting the slider and making new maps as needed
-
-[See How To Make A Bad Pixel Map](How-To-Make-A-Bad-Pixel-Map)
-
-# 2. Prepare and apply calibration frames
-
-Prepare and apply ~~darks~~, flats and bias frames to remove hot pixels, vignetting, etc.
-
-* see [How To Take Flats](How-To-Take-Flats)
+* see [How To Make A Bad Pixel Map](How-To-Make-A-Bad-Pixel-Map)
 * see [How To Take Bias Frames](How-To-Take-Bias-Frames)
+* see [How To Take Flats](How-To-Take-Flats) - must be taken each session.
 
-# 3. Convert RAW images
+The `BPM` and `bias` frames can be taken ahead of time and used for multiple sessions. The `flats` must be taken each session.
+
+# 2. Convert RAW images
 
 Convert RAW images into color via Demosaic and square-up your pixels
 
 
-# 4. Normalize the images
+# 3. Normalize the images
 
 
-# 5. Grading and Removing Frames
+# 4. Grading and Removing Frames
 
 
-# 6. Stack the images (Align and Combine)
+# 5. Stack the images (Align and Combine)
 
 
-# 7. Crop the image to clean it up
+# 6. Crop the image to clean it up
 
 
-# 8. Remove skyglow hue
+# 7. Remove skyglow hue
 
 
-# 9. Stretch the image (Levels, DDP, etc)
+# 8. Stretch the image (Levels, DDP, etc)
 
 
 
 # Appendix A
 
-My workflow is mostly based on [this Astronomyshed youtube video](https://www.youtube.com/watch?v=OMhLYg-xPuc).  [Here](http://firstlight.azurewebsites.net/?p=651) is a summary in writing of that video. I cut/past the summary below for my convenience:
+My workflow is mostly based on [this Astronomyshed youtube video](https://www.youtube.com/watch?v=OMhLYg-xPuc).   [Here](http://firstlight.azurewebsites.net/?p=651) is a summary in writing of that video. I cut/past the summary below for my convenience:
 
 
 
