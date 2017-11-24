@@ -8,7 +8,6 @@ I decided to go with `Bad Pixel Mapping` because:
 
 **Summary**: take a bunch of `darks`, stack them, then use Nebulosity's `BPM` tool.
 
-**Detail**: how to generate a `Bad Pixel Map` (`BPM`):
 
 * Take 31 `dark` frames at various exposures; 30,60,90,180,240 and 300 seconds.
   * The temperature for the `darks` should match the `lights`.  I stuck my camera in the freezer.
