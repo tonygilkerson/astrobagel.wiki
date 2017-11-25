@@ -48,30 +48,28 @@
 Looks like the **pixel scale method** is more accurate when compaired to the manufacture info for the scope.
 
 
-## 50mm Finder Scope modifed with 2x barlow  + `700D-T5i`
+## 50 mm Finder Scope modified with 2x barlow  + `700D-T5i`
 
 **Given**:
 * Results from `astrometry.net`
-  * size: 2.14 x 1.43 deg
-  * pixel scale:	1.48 arcsec/pixel
-* `700D-T5i` info
-  * chip size (mm):	22.29 x 14.84
-  * pixel size (micron): 4.3 X 4.3
-* Orion 80 mm ED Scope Manufacture info:
-  * fl = 600 mm
-  * aperture=80mm
-  * f/7.5
+  * size: 72.4 x 57.9 arcmin (1.21 x 0.965 degrees)
+  * pixel scale:	3.4 arcsec/pixel
+* Orion StarShoot AutoGuider info
+  * chip size (mm):	6.78 x 5.33
+  * pixel size (micron): 5.2 x 5.2
+* 50 mm Finder Scope modified Manufacture info:
+  * aperture=50mm
 
 
     FOV Method
     FL = 57.3 / (Field of View in degrees / sensor size in mm)
-    FL = 57.3 / (2.14 / 22.29)
-    FL = 594 mm
+    FL = 57.3 / (1.21 / 6.78)
+    FL = 321 mm
 
     Pixel Scale Method
     FL = 206.265 * (pixel size in microns / pixel scale in arcsec/pixel)
-    FL = 206.265 * 4.3 / 1.48
-    FL = 599.28
+    FL = 206.265 * 5.2 / 3.4
+    FL = 315 mm
 
 
 References:
