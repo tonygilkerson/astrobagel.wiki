@@ -13,7 +13,7 @@ T-shirt flats for my DSLR `700D-T5i`:
 
 * Drape a layer or two of a clean T-shirt over your objective and with a rubber band make sure there are no wrinkles
 * Set camera to `MANUAL` mode and the `ISO` to 400
-* Start with an exposure duration of `1/120`
+* Start with an exposure duration of `1/120` shown as `Tv120s`
   * Or run this plan and watch the histogram (`C:\aegmnt\astrobagel\media_library\BackyardEOS\Plans\FLAT-8INASTROGRAPH-SkyGlow.txt`)
 * Adjust the exposure level to hit the half saturation point.
   * Use the `Pixel Stats` in Nebulosity and compare the **MAX** to the **Mean** for the entire image. So that `Mean = MAX/2`
