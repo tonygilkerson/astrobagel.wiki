@@ -8,55 +8,118 @@ images.
 
 **The basic steps are as follows:**
 
-1. Prepare and apply calibration frames - Prepare and apply any sets of darks, flats or bias frames to remove hot pixels, vignetting, etc.
-2. Convert RAW images - Convert RAW images into color via Demosaic and square-up your pixels
+1. Prepare calibration frames
+2. Pre-process image sets
 3. Normalize the images
+4. Convert RAW images to Color and/or Pixel Squaring
 5. Grading and Removing Frames
-4. Stack the images (Align and Combine)
-7. Crop the image to clean it up
-5. Remove skyglow hue
-6. Stretch the image (Levels, DDP, etc)
+6. Stack the images (Align and Combine)
+7.  Crop off the edges
+99. Remove skyglow hue
+99. Stretch the image (Levels, DDP, etc)
 
+Reference: [Processing HowTo Craig Stark](https://www.stark-labs.com/help/nebulositytutorials/files/Processing_HowTo.pdf)
 
+# 1. Prepare calibration frames
 
-# 1. Prepare and apply calibration frames
+Prepare ~~darks~~`BPM` and `bias` frames to remove hot pixels, vignetting, etc.
 
-Prepare and apply ~~darks~~`BPM`, `flats` and `bias` frames to remove hot pixels, vignetting, etc.
+You should already have master calibration frames for 'BPM' and 'Bias'. The master calibration frames can be found here: `C:\aegmnt\astrobagel\media_library\Master_Calibration_Frames`:
 
 * see [How To Make A Bad Pixel Map](How-To-Make-A-Bad-Pixel-Map)
 * see [How To Take Bias Frames](How-To-Take-Bias-Frames)
+
+The `flats` must be taken each session:
+
 * see [How To Take Flats](How-To-Take-Flats) - must be taken each session.
 
-The `BPM` and `bias` frames can be taken ahead of time and used for multiple sessions. The `flats` must be taken each session.
+Now that you have a good set of `flats` we need to stack them to create a `maser-flat` image.
 
-# 2. Convert RAW images
+* select `Batch->Align and Combine Images`
+  * Output mode: **Save stack**
+  * Alignment method: **None (fixed)**
+  * Stacking function: **Average / default**
+  * Fine-tune star location: **false**
+* Name the resulting stack `master_flat_stackaverage_<original file name>`
 
-Convert RAW images into color via Demosaic and square-up your pixels
+
+# 2. Pre-process image sets
+
+Pre-process image sets to apply calibration frames.  
+
+* select `Batch->Pre-process image sets`
+  * Dark 1: **BPM RAW color**, select `bpm_` file
+  * Bias 1: select `master_bias` file
+  * Flat 1: **No bias, No dark, 3x3 median**, select  `master_flat` file
+  * Light 1: **Bias 1, Dark 1, Flat 1**,  select light sub files
+  * Stack method for biases, darks, and flats?: **Average**
+* when done you will have a set of files called `pproc_<original file name>`
 
 
 # 3. Normalize the images
 
+To get all frames to have roughly the same brightness we need to normalize our `pproc_` set.  I am using the newer feature called `Match histograms`
 
-# 4. Grading and Removing Frames
+* select `Batch->Match histograms`
+  * select the reference `pproc_` image
+  * then select all the `pproc_` image set
+ * when done you will have a set of files called `histm_pproc_<original file name>`
+
+# 4. Convert RAW images to Color and/or Pixel Squaring
+
+Convert RAW images into color via Demosaic and square-up your pixels
+
+* select `Batch->Batch Demosaic+Square RAW color`
+  * select the reference `pproc_` image
+  * then select all the `histm_pproc_` image set
+ * when done you will have a set of files called `recon_histm_pproc_<original file name>`
 
 
-# 5. Stack the images (Align and Combine)
+# 5. Grading and Removing Frames
+
+To remove "bad" frames select `File->Preview Files` and select the `recon_histm_pproc_` image set.
+
+# 6. Stack the images (Align and Combine)
+
+This is a two step process to first **align** the images then secondly to **combine** them:
+
+## Step A - Align:
+
+* select `Batch->Align and Combine Images`
+  * Output mode: **Save each file**
+  * Alignment method: **Translation**
+  * Fine-tune star location: **true**
+  * then select all the `recon_histm_pproc_` image set
+* Name the resulting stack `align_recon_histm_pproc_<original file name>`
+
+## Step B - Combine:
+
+* select `Batch->Align and Combine Images`
+  * Output mode: **save stack**
+  * Alignment method: **None**
+  * Stacking function: **Std. Dev. filter (1.5 - typical)**
+  * Fine-tune star location: **true**
+  * then select all the `align_recon_histm_pproc_` image set
+* Name the resulting stack `stackedstd15_align_recon_histm_pproc__<original file name>`
 
 
-# 6. Crop the image to clean it up
+# 7. Crop off the edges
 
+* make image selection
+* select `image->Crop`
 
-# 7. Remove skyglow hue
+# 8. Remove skyglow hue
 
+* select `Image->Adjust Color Background (Offset)`
 
-# 8. Stretch the image (Levels, DDP, etc)
+# x. Stretch the image (Levels, DDP, etc)
 
+* If you use `Digitial Development Processing` (`DDP`) do it first before using the Levels tool.
 
 
 # Appendix A
 
 My workflow is mostly based on [this Astronomyshed youtube video](https://www.youtube.com/watch?v=OMhLYg-xPuc).   [Here](http://firstlight.azurewebsites.net/?p=651) is a summary in writing of that video. I cut/past the summary below for my convenience:
-
 
 
 * Dark frames first. Choose Batch – align and combine. Save stack. Align: None. Stacking function: Average. fine-tune star: Off. Use odd numbers of calibration frames. Save as Master dark.

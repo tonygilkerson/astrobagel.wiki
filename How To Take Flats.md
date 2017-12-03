@@ -33,7 +33,7 @@ T-shirt flats for my DSLR `700D-T5i`:
 
 
 
-The following BackyardEOS plan and be used to find the right exposure. Under bright skys the `TV=1/120` looks good in Nebulosity histogram. **Note** the BackyardEOS histogram did not agree with Nebulosity, it was more to the left.
+The following BackyardEOS plan and be used to find the right exposure. Under bright skys the `TV=1/20` looks good in Nebulosity histogram. **Note** the BackyardEOS histogram did not agree with Nebulosity, it was more to the left.
 
 `C:\aegmnt\astrobagel\media_library\BackyardEOS\Plans\FLAT-8INASTROGRAPH-SkyGlow.txt`
 

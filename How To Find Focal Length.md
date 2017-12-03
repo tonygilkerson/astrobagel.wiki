@@ -39,13 +39,14 @@
     FL = 57.3 / (2.14 / 22.29)
     FL = 594 mm
 
+
     Pixel Scale Method
     FL = 206.265 * (pixel size in microns / pixel scale in arcsec/pixel)
     FL = 206.265 * 4.3 / 1.48
     FL = 599.28
 
 
-Looks like the **pixel scale method** is more accurate when compaired to the manufacture info for the scope.
+Looks like the **pixel scale method** is more accurate when compared to the manufacture info for the scope.
 
 
 ## 50 mm Finder Scope modified with 2x barlow  + `700D-T5i`

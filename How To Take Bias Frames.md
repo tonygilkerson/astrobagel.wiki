@@ -14,9 +14,6 @@ So sit on the couch, put the camera on the tripod, cover it up and run the follo
 
 # Footnotes
 
-My library location for `bias` frames:
-
-    C:\aegmnt\astrobagel\media_library\LIBRARY\BIAS
 
 **References**:
  * http://dslr-astrophotography.com/shoot-bias-frames-dslr/
