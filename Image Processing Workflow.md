@@ -15,10 +15,35 @@ images.
 5. Grading and Removing Frames
 6. Stack the images (Align and Combine)
 7.  Crop off the edges
-99. Remove skyglow hue
-99. Stretch the image (Levels, DDP, etc)
+8. Remove skyglow hue
+9. Stretch the image (Levels, DDP, etc)
 
 Reference: [Processing HowTo Craig Stark](https://www.stark-labs.com/help/nebulositytutorials/files/Processing_HowTo.pdf)
+
+
+**Filename Example**
+
+Following the process outlined below you will end up with an image file named like this:
+
+`curves_levels_ddp_adjcoloroffset_crop_stackedstd15_align_recon_histm_raw_pproc_M81_LIGHT_152s_1600iso_700DT5i+55f_8inAstroGraph_SkyGlow_20171130.jpg`
+
+Everytime I peformed an action I save a new copy of the image(s) and tac on a descriptive prefix:
+
+* *M81_LIGHT_152s_1600iso_700DT5i+55f_8inAstroGraph_SkyGlow_20171130* - About 17 to 30 subs named like this:
+ `<target>_<frametype>_<duration>_<iso>_<cameraname>_<tempetature>_<scope>_<filter>_<timestamp>`
+* *pproc*  - Preprocess subs by applying the calibration frames; flats, darks and bias
+* *histm* - Normalize subs by matching their histograms
+* *recon* - Convert RAW subs to color and pixel squaring
+* *align* -  Align subs but do not combine yet
+* *stackedstd15* - Combine the stack using a “std dev filter (1.5 - typical)” stacking function
+* *crop* - Crop the stacked image
+* *adjcoloroffset* - Adjust Color Background (Offset) to remove skyglow hue
+* *ddp* - Digital Development Processing
+* *levels* - Stretch with the levels tool
+* *curves* - Touch up with the curves tool
+
+
+
 
 # 1. Prepare calibration frames
 
@@ -100,21 +125,28 @@ This is a two step process to first **align** the images then secondly to **comb
   * Stacking function: **Std. Dev. filter (1.5 - typical)**
   * Fine-tune star location: **true**
   * then select all the `align_recon_histm_pproc_` image set
-* Name the resulting stack `stackedstd15_align_recon_histm_pproc__<original file name>`
+* Name the resulting stack `stackedstd15_align_recon_histm_pproc_<original file name>`
 
 
 # 7. Crop off the edges
 
 * make image selection
 * select `image->Crop`
+* Name the resulting stack `crop_stackedstd15_align_recon_histm_pproc_<original file name>`
 
 # 8. Remove skyglow hue
 
 * select `Image->Adjust Color Background (Offset)`
+* Name the resulting stack `adjcoloroffset _crop_stackedstd15_align_recon_histm_pproc_<original file name>`
 
-# x. Stretch the image (Levels, DDP, etc)
+
+# 9. Stretch the image (Levels, DDP, etc)
 
 * If you use `Digitial Development Processing` (`DDP`) do it first before using the Levels tool.
+* Strech, strech and strech using the levels tool
+* Touch up with the curves tool
+* Name the resulting stack `curves_levles_ddp_adjcoloroffset _crop_stackedstd15_align_recon_histm_pproc_<original file name>` according to what was actually done
+
 
 
 # Appendix A
