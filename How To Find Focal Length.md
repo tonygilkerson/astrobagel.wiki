@@ -19,6 +19,37 @@
 
 # Examples
 
+
+## 8in Astrograph Scope + `700D-T5i`
+
+**Given**:
+* Results from `astrometry.net`
+  * size: 1.39 x 0.93 deg (83.7 x 55.8 arcmin)
+  * pixel scale:	0.964 arcsec/pixel
+* `700D-T5i` info
+  * chip size (mm):	22.29 x 14.84
+  * pixel size (micron): 4.3 X 4.3
+* Orion 80 mm ED Scope Manufacture info:
+  * fl = 800 mm
+  * aperture = 203 mm
+  * f/3.9
+
+
+    FOV Method
+    FL = 57.3 / (Field of View in degrees / sensor size in mm)
+    FL = 57.3 / (1.39/ 22.29)
+    FL = 594 mm
+
+
+    Pixel Scale Method
+    FL = 206.265 * (pixel size in microns / pixel scale in arcsec/pixel)
+    FL = 206.265 * 4.3 / 1.48
+    FL = 599.28
+
+
+Looks like the **pixel scale method** is more accurate when compared to the manufacture info for the scope.
+
+
 ## Orion 80 mm ED Scope + `700D-T5i`
 
 **Given**:
@@ -30,7 +61,7 @@
   * pixel size (micron): 4.3 X 4.3
 * Orion 80 mm ED Scope Manufacture info:
   * fl = 600 mm
-  * aperture=80mm
+  * aperture=80 mm
   * f/7.5
 
 
@@ -43,7 +74,7 @@
     Pixel Scale Method
     FL = 206.265 * (pixel size in microns / pixel scale in arcsec/pixel)
     FL = 206.265 * 4.3 / 1.48
-    FL = 599.28
+    FL = 599.28 mm
 
 
 Looks like the **pixel scale method** is more accurate when compared to the manufacture info for the scope.
