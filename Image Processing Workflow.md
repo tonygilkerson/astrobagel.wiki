@@ -97,7 +97,6 @@ To get all frames to have roughly the same brightness we need to normalize our `
 Convert RAW images into color via Demosaic and square-up your pixels
 
 * select `Batch->Batch Demosaic+Square RAW color`
-  * select the reference `hist_pproc_` image
   * select the `histm_pproc_` image set
   * **Filename:** `recon_histm_pproc_<original file name>`
 
