@@ -1,0 +1,14 @@
+
+# Getting Started
+
+I am thinking of fully or partially automating my observatory.  By that I mean if I can get it to run unattended for 6 hours or so I will be happy.  My mount is computerized so the major challenge is getting the dome to spin so that the telescope is always pointed at the slit.
+
+My initial thoughts are to rig up a wench or a garage door lift and somehow control the wireless remote with an raspberry pi.  Or if the remote works from the house I might settle for a webcam that would show me when the dome needs to move and do it from the house. I would not be able to go to sleep but at lease I would not have to go out in the cold just to move the dome a few inches :-)
+
+
+Here is some early research:
+* [X-BULL 12V 4500LBS Recovery ATV /UTV Winch Kits Wireless Remote control] (https://www.amazon.com/X-BULL-4500LBS-Recovery-Wireless-control/dp/B06VV77ZNV/ref=sr_1_1_sspa?ie=UTF8&qid=1514523807&sr=8-1-spons&keywords=warn+wireless+winch+remote&psc=1)
+* [LIEBMAYA Wireless Winch Remote Control Kit for Truck Jeep ATV SUV 12V Switch Handset](https://www.amazon.com/LIEBMAYA-Wireless-Remote-Control-Handset/dp/B01MQWNWTI/ref=sr_1_3?ie=UTF8&qid=1514524201&sr=8-3&keywords=wireless+winch+control)
+* [FLEXCHARGE DIGITAL DC TIMER](https://www.altestore.com/store/enclosures-electrical-safety/miscellaneous-electrical-parts/switches/timers/flexcharge-digital-dc-timer-p2342/)
+* [RPi relay](http://www.susa.net/wordpress/2012/06/raspberry-pi-relay-using-gpio/)
+* [Baomain CN101A DC 12V 16A Amps Digital LCD Power Programmable Timer Time Relay Switch Support 17-times Daily Weekly Program](https://www.amazon.com/dp/B01B165XZS/ref=asc_df_B01B165XZS5317773/?tag=hyprod-20&creative=395033&creativeASIN=B01B165XZS&linkCode=df0&hvadid=216539147262&hvpos=1o1&hvnetw=g&hvrand=14268368059540198383&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9014901&hvtargid=pla-351536327915)
