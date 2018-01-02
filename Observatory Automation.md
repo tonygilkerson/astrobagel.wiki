@@ -1,3 +1,23 @@
+# Update - 2018-01-01 Happy New Year
+
+I posted a question on cloudynights.com titled [how to drive a very heavy dome](https://www.cloudynights.com/topic/603561-how-to-drive-a-very-heavy-dome/) and got a lot of good feeback.  
+
+**refocus** - I am going to focus on making the dome easy to spin and worry about the motor drive later. I will get back to it, anyway making it easy to spin should increase my drive options.
+
+From all the responses the one overwhelming suggestions was to get better caster wheels.  As a result:
+
+* I plan to first see if it is possible to reuse the existing caster plate and just replace the wheels with slightly larger ones.
+* If that does not work then I will consider adding more caster
+* Reposition the bolts to be **under** the caster plate so that I can adjust the height and thus its tension.  
+
+
+Here are some good casters but I can not buy until I run out to the barn and take measurements:
+* [How To Measure A Caster Wheel](http://servicecaster.com/casters-blog/how-to-measure-a-caster-wheel/)
+*  [4" x 2" Polyurethane Wheel for Casters or Equipment 500 lb Cap](http://shop.servicecaster.com/4-x-2-Polyurethane-on-Poly-Wheel-p/scc-ppur420.htm)
+* [4" x 2" Semi Steel Cast Iron Wheel for Casters or Equipment 700 lb](http://shop.servicecaster.com/4-inch-Semi-Steel-Wheel-p/scc-ssr420.htm)
+*
+
+
 
 # Getting Started
 
