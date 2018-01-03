@@ -1,6 +1,6 @@
 # Update - 2018-01-01 Happy New Year
 
-I posted a question on cloudynights.com titled [how to drive a very heavy dome](https://www.cloudynights.com/topic/603561-how-to-drive-a-very-heavy-dome/) and got a lot of good feeback.  
+I posted a question on cloudynights.com titled [how to drive a very heavy dome](https://www.cloudynights.com/topic/603561-how-to-drive-a-very-heavy-dome/) and got a lot of good feedback.  
 
 **refocus** - I am going to focus on making the dome easy to spin and worry about the motor drive later. I will get back to it, anyway making it easy to spin should increase my drive options.
 
@@ -14,8 +14,10 @@ From all the responses the one overwhelming suggestions was to get better caster
 Here are some good casters but I can not buy until I run out to the barn and take measurements:
 * [How To Measure A Caster Wheel](http://servicecaster.com/casters-blog/how-to-measure-a-caster-wheel/)
 *  [4" x 2" Polyurethane Wheel for Casters or Equipment 500 lb Cap](http://shop.servicecaster.com/4-x-2-Polyurethane-on-Poly-Wheel-p/scc-ppur420.htm)
-* [4" x 2" Semi Steel Cast Iron Wheel for Casters or Equipment 700 lb](http://shop.servicecaster.com/4-inch-Semi-Steel-Wheel-p/scc-ssr420.htm)
-*
+* [Shim Stock](https://www.grainger.com/category/shim-stock/shim-and-shim-stock/raw-materials/ecatalog/N-194w)
+* [Raw Materials](https://www.grainger.com/category/raw-materials/ecatalog/N-bis)
+
+
 
 
 
