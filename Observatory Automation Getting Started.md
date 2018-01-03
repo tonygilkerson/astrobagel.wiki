@@ -15,7 +15,9 @@ Here are some good casters but I can not buy until I run out to the barn and tak
 * [How To Measure A Caster Wheel](http://servicecaster.com/casters-blog/how-to-measure-a-caster-wheel/)
 *  [4" x 2" Polyurethane Wheel for Casters or Equipment 500 lb Cap](http://shop.servicecaster.com/4-x-2-Polyurethane-on-Poly-Wheel-p/scc-ppur420.htm)
 * [Shim Stock](https://www.grainger.com/category/shim-stock/shim-and-shim-stock/raw-materials/ecatalog/N-194w)
-* [Raw Materials](https://www.grainger.com/category/raw-materials/ecatalog/N-bis)
+* [Raw Materials from Grainger](https://www.grainger.com/category/raw-materials/ecatalog/N-bis)
+* [Reducing Bushings from Grainger](https://www.grainger.com/category/reducing-bushings/bushings/power-transmission/ecatalog/N-apy?searchRedirect=bushing)
+* [Another good resource is McMasters-Carr. they are quite excellent too on their return policy.](https://www.mcmaster.com/)
 
 
 
