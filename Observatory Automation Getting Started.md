@@ -12,6 +12,17 @@ From all the responses the one overwhelming suggestions was to get better caster
 
 
 Here are some good casters but I can not buy until I run out to the barn and take measurements:
+
+Top pics:
+
+* [5" ERGOLASTOMER WHEEL RIGID CASTER - 1250 LBS. CAPACITY - 28HU50JI6417YY](https://source4industries.com/casters/plate-casters/plate-casters-fixed-rigid/polyurethane-tread-fixed-rigid/5-ergolastomer-wheel-rigid-caster-1250lbs-capacity-28hu50ji0417yy?sort=rating&order=DESC&limit=100)
+* [5" POLYMADIC WHEEL RIGID CASTER - 750 LBS. CAPACITY - 28PM50JI0417YY](https://source4industries.com/casters/plate-casters/plate-casters-fixed-rigid/polyurethane-tread-fixed-rigid/5-polymadic-wheel-rigid-caster-750lb-capacity-28pi50ji0417yy?sort=rating&order=DESC&limit=100)
+* [5" POLYON MAXROK WHEEL RIGID CASTER - 1000 LBS. CAPACITY - 28MU50JG6017YY](https://source4industries.com/5-polyon-maxrok-wheel-rigid-caster-1000lb-capacity-28mu50jg0417yy)
+
+more:
+
+
+* [5in rigid, heavy duty, ball bearings](https://source4industries.com/casters/plate-casters/plate-casters-fixed-rigid?sort=rating&order=DESC&filter=269,129,296,269,129,133)
 * [How To Measure A Caster Wheel](http://servicecaster.com/casters-blog/how-to-measure-a-caster-wheel/)
 *  [4" x 2" Polyurethane Wheel for Casters or Equipment 500 lb Cap](http://shop.servicecaster.com/4-x-2-Polyurethane-on-Poly-Wheel-p/scc-ppur420.htm)
 * [Shim Stock](https://www.grainger.com/category/shim-stock/shim-and-shim-stock/raw-materials/ecatalog/N-194w)
@@ -22,7 +33,10 @@ Here are some good casters but I can not buy until I run out to the barn and tak
 * [6 pcs Miratek polyurethane 3.5" 3-1/2" OD roller wheels casters cart dolly 250lb](https://www.ebay.com/itm/6-pcs-Miratek-polyurethane-3-5-3-1-2-OD-roller-wheels-casters-cart-dolly-250lb/253340273708?hash=item3afc41cc2c:g:WAwAAOSwSlBY1UCh)
 * [4 Pack 4" Caster Wheels Swivel Plate Total Lock Brake Red Polyurethane PU 350LBs](https://www.ebay.com/itm/4-Pack-4-Caster-Wheels-Swivel-Plate-Total-Lock-Brake-Red-Polyurethane-PU-350LBs/252639181352?epid=1778732162&hash=item3ad277fa28:g:tCkAAOSwaeRZJdRA)
 * [4 pack 3" Swivel Casters Polyurethane Wheel w/ Total Lock Brake 400 lbs. each / Precision Sealed Ball ](https://www.amazon.com/Swivel-Casters-Polyurethane-Precision-Bearing/dp/B01H7S1JKW/ref=sr_1_4?ie=UTF8&qid=1514867046&sr=8-4&keywords=3%22+ball+bearing+caster#feature-bullets-btf)
-*
+
+In store, at Lowes:
+* [Waxman 5-in Rubber Rigid Caster](https://www.lowes.com/pd/Waxman-5-in-Rubber-Rigid-Caster/3037180) - (at the barn)[https://www.lowes.com/pd/Waxman-5-in-Rubber-Rigid-Caster/3037180]
+
 
 
 
