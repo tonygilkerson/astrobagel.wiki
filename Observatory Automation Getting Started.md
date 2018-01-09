@@ -1,3 +1,13 @@
+# Update - 2018-01008
+
+I put in [an order](https://source4industries.com/index.php?route=account/order/info&order_id=2346) for some wheels: 
+
+* [5" wheels 700lb capacity $12](https://source4industries.com/5-polymadic-wheel-rigid-caster-750lb-capacity-28pi50ji0417yy) - Got three of these to do a prototype
+* [5" wheels 1250lb capacity for $21](https://source4industries.com/casters/plate-casters/plate-casters-fixed-rigid/polyurethane-tread-fixed-rigid/5-ergolastomer-wheel-rigid-caster-1250lbs-capacity-28hu50ji0417yy?sort=rating&order=DESC&limit=100) - I will get these if needed but I am hoping the $12 wheels will do the job.
+
+
+
+
 # Update - 2018-01-01 Happy New Year
 
 I posted a question on cloudynights.com titled [how to drive a very heavy dome](https://www.cloudynights.com/topic/603561-how-to-drive-a-very-heavy-dome/) and got a lot of good feedback.  
@@ -18,6 +28,8 @@ Top pics:
 * [5" ERGOLASTOMER WHEEL RIGID CASTER - 1250 LBS. CAPACITY - 28HU50JI6417YY](https://source4industries.com/casters/plate-casters/plate-casters-fixed-rigid/polyurethane-tread-fixed-rigid/5-ergolastomer-wheel-rigid-caster-1250lbs-capacity-28hu50ji0417yy?sort=rating&order=DESC&limit=100)
 * [5" POLYMADIC WHEEL RIGID CASTER - 750 LBS. CAPACITY - 28PM50JI0417YY](https://source4industries.com/casters/plate-casters/plate-casters-fixed-rigid/polyurethane-tread-fixed-rigid/5-polymadic-wheel-rigid-caster-750lb-capacity-28pi50ji0417yy?sort=rating&order=DESC&limit=100)
 * [5" POLYON MAXROK WHEEL RIGID CASTER - 1000 LBS. CAPACITY - 28MU50JG6017YY](https://source4industries.com/5-polyon-maxrok-wheel-rigid-caster-1000lb-capacity-28mu50jg0417yy)
+* [
+5″ Polyon Rigid – 27/28 Series](http://castersolutionsinc.com/product/28pu5/)
 
 more:
 
