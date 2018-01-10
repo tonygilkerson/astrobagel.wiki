@@ -1,12 +1,13 @@
 # Update - 2018-01008
 
-I put in [an order](https://source4industries.com/index.php?route=account/order/info&order_id=2346) for some wheels: 
+I put in [an order](https://source4industries.com/index.php?route=account/order/info&order_id=2346) for some wheels:
 
 * [5" wheels 700lb capacity $12](https://source4industries.com/5-polymadic-wheel-rigid-caster-750lb-capacity-28pi50ji0417yy) - Got three of these to do a prototype
 * [5" wheels 1250lb capacity for $21](https://source4industries.com/casters/plate-casters/plate-casters-fixed-rigid/polyurethane-tread-fixed-rigid/5-ergolastomer-wheel-rigid-caster-1250lbs-capacity-28hu50ji0417yy?sort=rating&order=DESC&limit=100) - I will get these if needed but I am hoping the $12 wheels will do the job.
 
 
-
+Rotation:
+[good idea for roation](https://www.youtube.com/watch?v=1Mvh4uwU9vg)
 
 # Update - 2018-01-01 Happy New Year
 
