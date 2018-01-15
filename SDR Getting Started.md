@@ -1,3 +1,8 @@
+# I got my SDR USB device
+
+* [Radio reference Delaware County Ohio](https://www.radioreference.com/apps/db/?ctid=2060)
+
+# Getting Started 1/1/2018
 I just stumbled onto something very cool, SDR or software defined radio.
 
 Here are some links to help get started.  Once I figure out what to buy I will probably do this.

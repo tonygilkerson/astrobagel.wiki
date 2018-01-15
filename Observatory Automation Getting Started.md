@@ -1,4 +1,31 @@
-# Update - 2018-01008
+# Update - 1/15/2018 - The Three 5" wheels prototype was a success
+
+I installed three [5" wheels 700lb capacity $12](https://source4industries.com/5-polymadic-wheel-rigid-caster-750lb-capacity-28pi50ji0417yy) and they work great! I won't be needing more wheels, and the $12 guys seem to work just fine.
+
+**I can move the dome with my fingers!!**  
+
+However, I now have a few new things to deal with:
+
+* Now the dome is a few inches higher than the block wall. I am going to modify the caster plate to se if I can bring it down but I might need to extend the come a few inches.
+* Now that it rolls so easy I need to work about it staying in place.  I don't want the wind to move it around.  I am going to look for a lift to raise it off the wheels, this is good to prevent flat spots as well.  
+
+
+**Ideas for things to extend the dome**
+
+* [vinyl molding](https://www.mcmaster.com/#vinyl-molding/=1b4xufc)
+
+
+**Ideas for this to lift the dome**
+
+* [Small Scissor Jack
+](https://www.mcmaster.com/#2952t51/=1b4xcoc)
+* [leveling jacks](https://www.mcmaster.com/#lifting-jacks/=1b4xmqk)
+* jack screws were suggested on cloudynights - maybe a homemade jack screw with wood and big screws
+
+
+
+
+# Update - 1/8/2018
 
 I put in [an order](https://source4industries.com/index.php?route=account/order/info&order_id=2346) for some wheels:
 
@@ -9,7 +36,7 @@ I put in [an order](https://source4industries.com/index.php?route=account/order/
 Rotation:
 [good idea for roation](https://www.youtube.com/watch?v=1Mvh4uwU9vg)
 
-# Update - 2018-01-01 Happy New Year
+# Update - 1/1/2018 Happy New Year
 
 I posted a question on cloudynights.com titled [how to drive a very heavy dome](https://www.cloudynights.com/topic/603561-how-to-drive-a-very-heavy-dome/) and got a lot of good feedback.  
 
