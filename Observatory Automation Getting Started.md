@@ -1,3 +1,26 @@
+# Update - 2/8/2018 - Now I am thinking about dome control software
+
+Here is [my cloudynights post](https://www.cloudynights.com/topic/607343-dome-rotation-what-motor-size-do-i-need/) where I asked for advice on motor size and motor prototype.  The advice so far:
+* Advise against a stepper.  Even geared down would need to be pretty big and not needed. Easiest is probably a DC motor with variable speed drive.  Better dynamic range and torque.  Windshield wiper motors, the dump truck tarp motor
+* Can use a luggage of fishing  scale to figure out how much force is needed to turn the dome.
+
+My initial thought was to get a motor then work backwards and figure out how to control it but now I am thinking about first build out the control (software and control boards) first.
+
+* [LesveDome](http://www.dppobservatory.net/DomeAutomation/DomeDriver.php)
+* [fostersystems](http://fostersystems.com/)
+
+Posts of interest:
+* https://www.cloudynights.com/topic/393929-dome-rotation-motors/?p=5045778
+* https://stargazerslounge.com/topic/47619-diy-dome-automation/?do=findComment&comment=475954
+* https://www.youtube.com/watch?v=1Mvh4uwU9vg
+* https://optcorp.com/products/explora-dome-rotation-system-with-foster-control-system
+* https://www.homedome.com/store/product_automation.htm
+* https://www.cloudynights.com/topic/561924-anyone-recommend-a-ascom-controllable-dome-rotation-kit/?p=7642550
+* https://www.dfrobot.com/wiki/index.php/TB6600_Stepper_Motor_Driver_SKU:_DRI0043
+
+
+
+
 # Update - 1/15/2018 - The Three 5" wheels prototype was a success
 
 I installed three [5" wheels 700lb capacity $12](https://source4industries.com/5-polymadic-wheel-rigid-caster-750lb-capacity-28pi50ji0417yy) and they work great! I won't be needing more wheels, and the $12 guys seem to work just fine.
