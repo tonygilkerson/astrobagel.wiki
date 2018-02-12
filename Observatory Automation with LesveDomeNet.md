@@ -29,6 +29,7 @@ TBD
 # Reference
 
 * For help download the [LesveDomeNet chm doc file](docs/LesveDomeNet/LesveDomeNet.chm). Before you can view it you must right-click->properties and select **unlock**
+  * here is a [pdf version of the help](http://www.dppobservatory.net/DomeAutomation/LesveDomeNet.pdf)
 * [Lessons in Electric Circuits](https://www.allaboutcircuits.com/textbook/)
 * [How to meter check a diode](https://www.allaboutcircuits.com/textbook/semiconductors/chpt-3/meter-check-of-a-diode/)
 * LeveDomeNet_Readme.txt
