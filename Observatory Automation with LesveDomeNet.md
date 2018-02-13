@@ -14,6 +14,7 @@ TBD
 # Azimuth sensor
 
 TBD
+* [Bourns EM14](https://www.mouser.com/ProductDetail/Bourns/EM14A1D-C24-L132N?qs=HVbQlW5zcXX5jw635pDRyQ%3d%3d)
 
 
 # Home position switch
@@ -24,7 +25,16 @@ TBD
 
 # Dome drive
 
-TBD
+I am thinking about getting this for the motor drive:
+* [PN00113 - 5 RPM High Torque Conveyor and Rotisserie Gear Motor 12V DC Reversible](https://makermotor.com/5-rpm-high-torque-conveyor-and-rotisserie-gear-motor-12v-dc-reversible/)
+
+
+Related:
+
+* Related CN post: [Dome rotation what motor size do I need?](https://www.cloudynights.com/topic/607343-dome-rotation-what-motor-size-do-i-need/)
+* [motor sprocket](https://makermotor.com/sprocket-for-pn01007-and-pn01107-series/)
+* https://www.morningstarobs.com/dome-automation.html
+
 
 # Reference
 
