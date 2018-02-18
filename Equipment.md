@@ -29,8 +29,10 @@
 |**Orion StarShoot AutoGuider**<br>(monochrome) | 1280 x 1024            | 6.78 x 5.33       | 5.2 x 5.2                 |
 
 
+# Artificial star
 
-
+* [Hubble 5-star Artificial Stars](http://www.hubbleoptics.com/artificial-stars.html)
+* [FAQ](http://www.hubbleoptics.com/files/Hubble5starFAQ.pdf)
 
 # Footnotes
 
