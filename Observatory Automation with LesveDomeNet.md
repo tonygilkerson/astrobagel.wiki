@@ -28,12 +28,16 @@ TBD
 I am thinking about getting this for the motor drive:
 * [PN00113 - 5 RPM High Torque Conveyor and Rotisserie Gear Motor 12V DC Reversible](https://makermotor.com/5-rpm-high-torque-conveyor-and-rotisserie-gear-motor-12v-dc-reversible/)
 
+Currently planning on putting a sprocket on one of the caster wheels but need to find a sprocket.  Searching for **plate sprockets** brings back good results.
+* [40A27 Sprocket, 27 Tooth Sprocket, Carbon steel with heat treated teeth. OD: 4.58"](http://www.usabearingsandbelts.com/m7/40A27--type-a-40a27-27-tooth-sprocket-40a27-sprocket.html)
+
 
 Related:
 
 * Related CN post: [Dome rotation what motor size do I need?](https://www.cloudynights.com/topic/607343-dome-rotation-what-motor-size-do-i-need/)
 * [motor sprocket](https://makermotor.com/sprocket-for-pn01007-and-pn01107-series/)
 * https://www.morningstarobs.com/dome-automation.html
+* https://octopart.com/em14a1d-c24-l108s-bourns-25406612
 
 
 # Reference
