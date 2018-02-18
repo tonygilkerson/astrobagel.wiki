@@ -13,8 +13,19 @@ TBD
 
 # Azimuth sensor
 
-TBD
-* [Bourns EM14](https://www.mouser.com/ProductDetail/Bourns/EM14A1D-C24-L132N?qs=HVbQlW5zcXX5jw635pDRyQ%3d%3d)
+TBD - DIY azimuth sensor information is on the [LesveDomeNet site](http://www.dppobservatory.net)
+
+Or I could use an **Encoder**
+
+* [EM14 Encoder  652-EM14A0D-C24-L08N](http://www.mouser.com/search/ProductDetail.aspx?r=652%2dEM14A0D%2dC24%2dL08N)
+  * see [msg in yahoo group on this topic](https://groups.yahoo.com/neo/groups/lesvedome/conversations/messages/3611)
+  * 12" Ribbon Cable
+        652-H-290-2
+        MFG Part No:H-290-2
+        H-290-2
+        Bourns Ribbon Cables / IDC Cables
+         TARIC:8538909999 ECCN:EAR99 COO:MX
+
 
 
 # Home position switch
