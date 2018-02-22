@@ -4,7 +4,7 @@ The LesveDomeNet dome control is based on a USB I/O controller, 2 relays, an azi
 
 * [Velleman K8055N Usb Experiment Interface Board](https://www.amazon.com/Velleman-K8055N-Experiment-Interface-Board/dp/B0088I0OEI/ref=sr_1_1?ie=UTF8&qid=1518307972&sr=8-1&keywords=Velleman+K8055N)
   * Order 2/10/2018 - Amazon Order Number: 114-5722661-4746627
-
+* [Velleman VM110N Usb Interface Card Module](https://www.amazon.com/Velleman-VM110N-Interface-Card-Module/dp/B007OWQ23Q) - this is the same as the K8055N but comes assembled!
 
 # Relays
 
