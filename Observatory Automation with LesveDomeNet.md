@@ -1,5 +1,18 @@
 The LesveDomeNet dome control is based on a USB I/O controller, 2 relays, an azimuth sensor and a home position switch.
 
+# Architecture
+
+TBD - When I figure things out I will replace the following architecture overview image (taken from)  [the LesevDom main page](https://www.morningstarobs.com/dome-automation.html) with a drawing of my own, something that is specific to my setup.
+
+![Architecture Overview](Architecture_Overview.JPG)
+
+
+**Reference**
+
+* [This page](https://www.morningstarobs.com/dome-automation.html) provides some details of Morning Star's efforts in automating his Exploradome using the LesveDome system
+
+
+
 # USB I/O controller
 
 * [Velleman K8055N Usb Experiment Interface Board](https://www.amazon.com/Velleman-K8055N-Experiment-Interface-Board/dp/B0088I0OEI/ref=sr_1_1?ie=UTF8&qid=1518307972&sr=8-1&keywords=Velleman+K8055N)
@@ -11,7 +24,7 @@ The LesveDomeNet dome control is based on a USB I/O controller, 2 relays, an azi
 TBD
 
 
-# Azimuth sensor
+# Azimuth sensor / encoder
 
 TBD - DIY azimuth sensor information is on the [LesveDomeNet site](http://www.dppobservatory.net)
 
@@ -57,7 +70,7 @@ Looking to repurpose a use motor:
 
 
 
-Related:
+**Reference**
 
 * Related CN post: [Dome rotation what motor size do I need?](https://www.cloudynights.com/topic/607343-dome-rotation-what-motor-size-do-i-need/)
 * Motor alternatives if things don't workout:
@@ -65,13 +78,11 @@ Related:
   * [motor sprocket](https://makermotor.com/sprocket-for-pn01007-and-pn01107-series/)
 
 
-# Reference
 
-**LesveDome system examples**:
-* [This page](https://www.morningstarobs.com/dome-automation.html) provides some details of Morning Star's efforts in automating his Exploradome useing the LesveDome system
+# Software
 
+I am using the [LesveDome System](http://www.dppobservatory.net/DomeAutomation/DomeDriver.php)
 
-**LesveDome Software Info**
 * For help download the [LesveDomeNet chm doc file](docs/LesveDomeNet/LesveDomeNet.chm). Before you can view it you must right-click->properties and select **unlock**
   * here is a [pdf version of the help](http://www.dppobservatory.net/DomeAutomation/LesveDomeNet.pdf)
 * LeveDomeNet_Readme.txt
@@ -92,6 +103,8 @@ Related:
 
 	    ASCOM.LesveDomeNet.UserInterface.exe
 
-**Miscellaneous**
+
+# Miscellaneous
+
 * [Lessons in Electric Circuits](https://www.allaboutcircuits.com/textbook/)
 * [How to meter check a diode](https://www.allaboutcircuits.com/textbook/semiconductors/chpt-3/meter-check-of-a-diode/)
