@@ -36,27 +36,44 @@ Or I could use an **Encoder**
 
 # Dome drive
 
-I am thinking about getting this for the motor drive:
-* [PN00113 - 5 RPM High Torque Conveyor and Rotisserie Gear Motor 12V DC Reversible](https://makermotor.com/5-rpm-high-torque-conveyor-and-rotisserie-gear-motor-12v-dc-reversible/)
+**Motor**
 
-Currently planning on putting a sprocket on one of the caster wheels but need to find a sprocket.  Searching for **plate sprockets** brings back good results.
-* [40A27 Sprocket, 27 Tooth Sprocket, Carbon steel with heat treated teeth. OD: 4.58"](http://www.usabearingsandbelts.com/m7/40A27--type-a-40a27-27-tooth-sprocket-40a27-sprocket.html)
+Looking to repurpose a use motor:
+
+| Attribute             | Value             |
+|-----------------------|-------------------|
+| Type                  | 24A4BEPM-3F       |
+| Voltes                | 130 (ac or dc?)   |
+| HZ:                   | DC, FF 1.0        |
+| A                     | 0.48              |
+| HP                    | 1/17              |
+| Ratio                 | 5.1               |
+| RPM                   | 500               |
+| Torq                  | 5.2 lb-in         |
+
+  * [specs plate image](https://photos.app.goo.gl/ujbp5TPfqTachaE43) taken from the side of the motor
+  * [full image of the motor](https://photos.app.goo.gl/x4T6hj4Hzk6cZoyE3)
+
+
 
 
 Related:
 
 * Related CN post: [Dome rotation what motor size do I need?](https://www.cloudynights.com/topic/607343-dome-rotation-what-motor-size-do-i-need/)
-* [motor sprocket](https://makermotor.com/sprocket-for-pn01007-and-pn01107-series/)
-* https://www.morningstarobs.com/dome-automation.html
-* https://octopart.com/em14a1d-c24-l108s-bourns-25406612
+* Motor alternatives if things don't workout:
+  * [PN00113 - 5 RPM High Torque Conveyor and Rotisserie Gear Motor 12V DC Reversible](https://makermotor.com/5-rpm-high-torque-conveyor-and-rotisserie-gear-motor-12v-dc-reversible/)
+  * [motor sprocket](https://makermotor.com/sprocket-for-pn01007-and-pn01107-series/)
 
 
 # Reference
 
+**LesveDome system examples**:
+* [This page](https://www.morningstarobs.com/dome-automation.html) provides some details of Morning Star's efforts in automating his Exploradome useing the LesveDome system
+
+
+**LesveDome Software Info**
 * For help download the [LesveDomeNet chm doc file](docs/LesveDomeNet/LesveDomeNet.chm). Before you can view it you must right-click->properties and select **unlock**
   * here is a [pdf version of the help](http://www.dppobservatory.net/DomeAutomation/LesveDomeNet.pdf)
-* [Lessons in Electric Circuits](https://www.allaboutcircuits.com/textbook/)
-* [How to meter check a diode](https://www.allaboutcircuits.com/textbook/semiconductors/chpt-3/meter-check-of-a-diode/)
 * LeveDomeNet_Readme.txt
 
       LesveDomeNet is installed as an ASCOM dome in the  directory
@@ -74,3 +91,7 @@ Related:
       A Graphical User Interface application to access the LesveDomeNet driver
 
 	    ASCOM.LesveDomeNet.UserInterface.exe
+
+**Miscellaneous**
+* [Lessons in Electric Circuits](https://www.allaboutcircuits.com/textbook/)
+* [How to meter check a diode](https://www.allaboutcircuits.com/textbook/semiconductors/chpt-3/meter-check-of-a-diode/)
