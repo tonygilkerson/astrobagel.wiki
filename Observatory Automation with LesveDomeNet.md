@@ -41,6 +41,7 @@ TBD - When I figure things out I will replace the following architecture overvie
 I plan to use the ELK relays as shown in [Ed Plumer's blog post](http://eplumer.blogspot.com/2010/01/observatory-gets-automated-dome.html)
 
 ![Electronic Scheam](ElectronicSchema.JPG)
+> This illustration is taken from my [Dome Automation Deck](https://docs.google.com/presentation/d/1IsdqK1QW8nvVLX0sG8YhwG0esepRR_Ro3I8UQupZdyE/edit?usp=sharing)
 
 # USB I/O controller
 
@@ -108,7 +109,7 @@ Or I could use an **Encoder**
 The dome drive system is made up of a motor with a *driver* sprocket that is connected by chain to a *driven* sprocket attached to a caster wheel.  The dome is resting on three caster wheels so that when one turns the dome will rotate. The following picture illustrates the setup:
 
 ![Dome Drive System](DomeDriveSystem.JPG)
-This illustration is taken from my [Dome Automation Deck](https://docs.google.com/presentation/d/1IsdqK1QW8nvVLX0sG8YhwG0esepRR_Ro3I8UQupZdyE/edit?usp=sharing)
+> This illustration is taken from my [Dome Automation Deck](https://docs.google.com/presentation/d/1IsdqK1QW8nvVLX0sG8YhwG0esepRR_Ro3I8UQupZdyE/edit?usp=sharing)
 
 
 * **Sm** - Sprocket attached to motor drive shaft,  10 Teeth
