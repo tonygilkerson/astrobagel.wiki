@@ -9,6 +9,7 @@ TBD - When I figure things out I will replace the following architecture overvie
 
 **Reference**
 
+* [Ed Plumer's Modification to LesveDome](http://eplumer.blogspot.com/2010/01/observatory-gets-automated-dome.html)
 * [Charles Harrow Schema](http://www.dppobservatory.net/DomeAutomation/Schematic.pdf)
 * [This page](https://www.morningstarobs.com/dome-automation.html) provides some details of Morning Star's efforts in automating his Exploradome using the LesveDome system
 
@@ -35,6 +36,11 @@ TBD - When I figure things out I will replace the following architecture overvie
 
 	    ASCOM.LesveDomeNet.UserInterface.exe
 
+# Electronic Schema
+
+I plan to use the ELK relays as shown in [Ed Plumer's blog post](http://eplumer.blogspot.com/2010/01/observatory-gets-automated-dome.html)
+
+![Electronic Scheam](ElectronicSchema.JPG)
 
 # USB I/O controller
 
@@ -43,35 +49,36 @@ TBD - When I figure things out I will replace the following architecture overvie
 * [Velleman VM110N Usb Interface Card Module](https://www.amazon.com/Velleman-VM110N-Interface-Card-Module/dp/B007OWQ23Q) - this is the same as the K8055N but comes assembled!
 
 
-TODO - this info is in the doc, read it!
 
+**Digital Input Channels**
 
-**Inputs**
+* **Input-1** - Azimuth Sensor “CCW motion”
+* **Input-2** - Home position switch
+* Input-3 - Scope turned on bit
+* **Input-4** - Dome Motor direction
+* **Input-5** - Azimuth Sensor “CW motion”
 
-* *Input-1* -  
-* *Input-2* -
-* *Input-3* -
-* *Input-4* -
-* *Input-5* -
+**Digital Output Channels**
 
-**Outputs**
+* **Output-1** - Dome Motor ON/OFF
+* **Output-2** - Dome Motor direction CW CCW
+* Output-3 - Scope On  - controlled by "Switch" driver as Switch #1
+* Output-4 - Scope Off - controlled by "Switch" driver as Switch #1
+* Output-5 - Shutter Open/Close. Open when relay is active
+* Output-6 - Ch#7 auxiliary relay - controlled by "Switch" driver as Switch #3
+* Output-7 - Dead Man Switch
 
-* *Output-1* - rotation ON/OFF
-* *Output-2* - rotation reverse
-* *Output-3* - scope ON
-* *Output-4* - scope OFF
-* *Output-5* - shutter ON/OFF
-* *Output-6* - shutter reverse
-* *Output-7* - extra
+> *More detail about inputs and outputs can be found in the [Lesve Doc](http://www.dppobservatory.net/DomeAutomation/LesveDomeNet.pdf) on page 15.*
+>
+>Note: Only the bold I/O channels noted above are used in my application.
 
 
 # Relays
 
-TBD
+I plan to use the ELK relays as shown in [Ed Plumer's blog post](http://eplumer.blogspot.com/2010/01/observatory-gets-automated-dome.html).  
 
-**Reference**
-
-* [ELK-912 Relay](https://www.elkproducts.com/product-catalog/elk-912-compact-relay-module-12-volt-dc-coil)
+* [ELK-912 Relay](https://www.elkproducts.com/product-catalog/elk-912-compact-relay-module-12-volt-dc-coil) - Single switch used to control dome motor on/off
+* [ELK-924 Relay](https://www.elkproducts.com/product-catalog/elk-924-sensitive-relay) - Two switches used to control dome Motor direction CW CCW
 
 # Azimuth sensor / encoder
 
@@ -97,6 +104,59 @@ Or I could use an **Encoder**
 
 
 # Dome drive
+
+The dome drive system is made up of a motor with a *driver* sprocket that is connected by chain to a *driven* sprocket attached to a caster wheel.  The dome is resting on three caster wheels so that when one turns the dome will rotate. The following picture illustrates the setup:
+
+![Dome Drive System](DomeDriveSystem.JPG)
+This illustration is taken from my [Dome Automation Deck](https://docs.google.com/presentation/d/1IsdqK1QW8nvVLX0sG8YhwG0esepRR_Ro3I8UQupZdyE/edit?usp=sharing)
+
+
+* **Sm** - Sprocket attached to motor drive shaft,  10 Teeth
+* **Sw** - Sprocket attached to 5” caster wheel used to drive the dome
+* **D** - The observatory dome, 11.5 ft diameter
+* **Rm** - Rotation of motor drive shaft
+* **Rw** - Rotation of drive wheel
+* **Rd** - Rotation of dome
+
+Below shows how to compute the ratio of **Rm** to **Rd** so dome speed can be used to determine the required motor speed.
+
+
+*Step 1* - Compute rotation ratio between the sprocket on the motor (Sm) and the sprocket on the wheel (Sw):
+
+> Given: **Sm** has 10 teeth and **Sw** has 25 teeth
+>
+>      Rm:Rw = 10/25 = 2/5
+
+*Step 2*  - Compute rotation ratio between the wheel and the dome
+
+> Given by observation; The wheel turns 27 times for each complete spin of the dome
+>
+>       Rw:Rd = 1/27
+
+*Step 3** - Combine the two ratios
+
+>     Rm:Rd  = (Rm:Rw)(Rw:Rd)
+>            = (2/5)(1/27)
+>            = 2/135
+>         
+>     Rd:Rm = 135/2
+>
+> Thus:
+> * 1 turn of the motor sprocket causes 2/135 turns of the dome
+> * Or 1 turn of the dome takes 67.5 turns of the motor sprocket
+
+
+| Dome RPM     | Motor RPM        |
+|--------------|------------------|
+| 1            |  68 = 1*(135/2)  |
+| 2            | 135 = 2*(135/2)  |
+| 3            | 202 = 3*(135/2)  |
+| 4            | 270 = 4*(135/2)  |
+| 5            | 338 = 5*(135/2)  |
+*This table uses the ratio computed above to determine RPMs*
+
+
+
 
 **Motor**
 
