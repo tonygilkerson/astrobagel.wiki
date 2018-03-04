@@ -65,9 +65,10 @@ I plan to use the ELK relays as shown in [Ed Plumer's blog post](http://eplumer.
 * **Output-2** - Dome Motor direction CW CCW
 * Output-3 - Scope On  - controlled by "Switch" driver as Switch #1
 * Output-4 - Scope Off - controlled by "Switch" driver as Switch #1
-* Output-5 - Shutter Open/Close. Open when relay is active
-* Output-6 - Ch#7 auxiliary relay - controlled by "Switch" driver as Switch #3
-* Output-7 - Dead Man Switch
+* Output-5 - Shutter Motor ON/OFF
+* Output-6 - Shutter Open/Close. Open when relay is active
+* Output-7 - Ch#7 auxiliary relay - controlled by "Switch" driver as Switch #3
+* Output-8 - Dead Man Switch
 
 > *More detail about inputs and outputs can be found in the [Lesve Doc](http://www.dppobservatory.net/DomeAutomation/LesveDomeNet.pdf) on page 15.*
 >
