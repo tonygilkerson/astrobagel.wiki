@@ -84,18 +84,17 @@ I plan to use the ELK relays as shown in [Ed Plumer's blog post](http://eplumer.
 
 # Azimuth sensor / encoder
 
-TBD - DIY azimuth sensor information is on the [LesveDomeNet site](http://www.dppobservatory.net)
+I am using the following encoder and cable for my azimuth sensor:
 
-Or I could use an **Encoder**
+![EM14 Encoder](EM14-Encoder.JPG)
 
-* [EM14 Encoder  652-EM14A0D-C24-L08N](http://www.mouser.com/search/ProductDetail.aspx?r=652%2dEM14A0D%2dC24%2dL08N)
-  * see [msg in yahoo group on this topic](https://groups.yahoo.com/neo/groups/lesvedome/conversations/messages/3611)
-  * 12" Ribbon Cable
-        652-H-290-2
-        MFG Part No:H-290-2
-        H-290-2
-        Bourns Ribbon Cables / IDC Cables
-         TARIC:8538909999 ECCN:EAR99 COO:MX
+* [EM14A0D-C24-L008N Encoders 1/4"FLAT 8PPR](https://www.mouser.com/ProductDetail/652-EM14A0D-C24-L08N)
+* [652-H-290-2 Ribbon Cables / IDC Cables EM 14 Cable](https://www.mouser.com/ProductDetail/?qs=aDvfjW3Ju8tjDoRkp%252b5DDQ%3d%3d)
+
+**Reference**
+* DIY azimuth sensor information is on the [LesveDomeNet site](http://www.dppobservatory.net)
+* see [msg in yahoo group on this topic](https://groups.yahoo.com/neo/groups/lesvedome/conversations/messages/3611)
+
 
 
 
