@@ -90,7 +90,7 @@ I am using the following encoder and cable for my azimuth sensor:
 
 * [EM14A0D-C24-L008N Encoders 1/4"FLAT 8PPR](https://www.mouser.com/ProductDetail/652-EM14A0D-C24-L08N)
 * [652-H-290-2 Ribbon Cables / IDC Cables EM 14 Cable](https://www.mouser.com/ProductDetail/?qs=aDvfjW3Ju8tjDoRkp%252b5DDQ%3d%3d)
-
+* Ordeed on 3/42018 from [Mouser](https://www.mouser.com) (Order Number: 13726326)
 **Reference**
 * DIY azimuth sensor information is on the [LesveDomeNet site](http://www.dppobservatory.net)
 * see [msg in yahoo group on this topic](https://groups.yahoo.com/neo/groups/lesvedome/conversations/messages/3611)
