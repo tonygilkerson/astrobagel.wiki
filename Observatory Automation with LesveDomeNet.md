@@ -40,6 +40,10 @@ TBD - When I figure things out I will replace the following architecture overvie
 
 I plan to use the ELK relays as shown in [Ed Plumer's blog post](http://eplumer.blogspot.com/2010/01/observatory-gets-automated-dome.html)
 
+![Component Schema](ComponentSchema.JPG)
+> This illustration is takne from my [EasyEDA Drawing](https://easyeda.com/editor#id=6b21021f7df346c48fed6a7d52815dd5)
+
+
 ![Electronic Scheam](ElectronicSchema.JPG)
 > This illustration is taken from my [Dome Automation Deck](https://docs.google.com/presentation/d/1IsdqK1QW8nvVLX0sG8YhwG0esepRR_Ro3I8UQupZdyE/edit?usp=sharing)
 
