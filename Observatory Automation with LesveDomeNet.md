@@ -196,5 +196,6 @@ Looking to repurpose a use motor:
 
 # Miscellaneous
 
+* [How to solder grid style PCB](https://www.youtube.com/watch?v=_ypW45Y8VSs)
 * [Lessons in Electric Circuits](https://www.allaboutcircuits.com/textbook/)
 * [How to meter check a diode](https://www.allaboutcircuits.com/textbook/semiconductors/chpt-3/meter-check-of-a-diode/)
