@@ -49,6 +49,15 @@ I plan to use the ELK relays as shown in [Ed Plumer's blog post](http://eplumer.
 
 # USB I/O controller
 
+**K8055N Schema**
+
+![K8055n-connection-schema.JPG](K8055n-schema.JPG)
+
+**K8055N Connection Schema**
+
+![K8055n-connection-schema.JPG](K8055n-connection-schema.JPG)
+> Taken from the [illustrated user manual](https://www.velleman.eu/downloads/0/illustrated/illustrated_assembly_manual_k8055n-uk.pdf)
+
 * [Velleman K8055N Usb Experiment Interface Board](https://www.amazon.com/Velleman-K8055N-Experiment-Interface-Board/dp/B0088I0OEI/ref=sr_1_1?ie=UTF8&qid=1518307972&sr=8-1&keywords=Velleman+K8055N)
   * Order 2/10/2018 - Amazon Order Number: 114-5722661-4746627
 * [Velleman VM110N Usb Interface Card Module](https://www.amazon.com/Velleman-VM110N-Interface-Card-Module/dp/B007OWQ23Q) - this is the same as the K8055N but comes assembled!
@@ -94,7 +103,7 @@ I am using the following encoder and cable for my azimuth sensor:
 
 * [EM14A0D-C24-L008N Encoders 1/4"FLAT 8PPR](https://www.mouser.com/ProductDetail/652-EM14A0D-C24-L08N)
 * [652-H-290-2 Ribbon Cables / IDC Cables EM 14 Cable](https://www.mouser.com/ProductDetail/?qs=aDvfjW3Ju8tjDoRkp%252b5DDQ%3d%3d)
-* Ordeed on 3/42018 from [Mouser](https://www.mouser.com) (Order Number: 13726326)
+* Ordered on 3/42018 from [Mouser](https://www.mouser.com) (Order Number: 13726326)
 **Reference**
 * DIY azimuth sensor information is on the [LesveDomeNet site](http://www.dppobservatory.net)
 * see [msg in yahoo group on this topic](https://groups.yahoo.com/neo/groups/lesvedome/conversations/messages/3611)
