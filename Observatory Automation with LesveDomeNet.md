@@ -47,11 +47,11 @@ I plan to use the ELK relays as shown in [Ed Plumer's blog post](http://eplumer.
 ![Electronic Scheam](ElectronicSchema.JPG)
 > This illustration is taken from my [Dome Automation Deck](https://docs.google.com/presentation/d/1IsdqK1QW8nvVLX0sG8YhwG0esepRR_Ro3I8UQupZdyE/edit?usp=sharing)
 
+** Based on Ed Plumer's Schema**
+![edplumer schema](EdPlumerSchema.jpg)
+> Adapted from [Ed Plumer Schema](http://eplumer.blogspot.com/2010/01/observatory-gets-automated-dome.html)
 # USB I/O controller
 
-**K8055N Schema**
-
-![K8055n-connection-schema.JPG](K8055n-schema.JPG)
 
 **K8055N Connection Schema**
 
