@@ -205,6 +205,10 @@ Looking to repurpose a use motor:
 
 # Miscellaneous
 
+* Wires:
+  * I believe for the PBC I will be using `solid 20 gauge (0.32mm) hookup wire`
+  * In [this video](https://www.youtube.com/watch?v=7a3dA4r8rxc) he is using `solid 30 gauge (0.25mm) rework wire`
+  * see: [AWG chart](http://www.firemountaingems.com/resources/encyclobeadia/charts/6404) for sizes
 * [How to solder grid style PCB](https://www.youtube.com/watch?v=_ypW45Y8VSs)
 * [Lessons in Electric Circuits](https://www.allaboutcircuits.com/textbook/)
 * [How to meter check a diode](https://www.allaboutcircuits.com/textbook/semiconductors/chpt-3/meter-check-of-a-diode/)
