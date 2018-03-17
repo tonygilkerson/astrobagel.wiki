@@ -132,44 +132,39 @@ The dome drive system is made up of a motor with a *driver* sprocket that is con
 * **Rw** - Rotation of drive wheel
 * **Rd** - Rotation of dome
 
-Below shows how to compute the ratio of **Rm** to **Rd** so dome speed can be used to determine the required motor speed.
+Below shows how to compute the ratio of **Rm** to **Rd** so dome speed can be computed given a certain motor speed.
 
-
-*Step 1* - Compute rotation ratio between the sprocket on the motor (Sm) and the sprocket on the wheel (Sw):
-
-> Given: **Sm** has 10 teeth and **Sw** has 25 teeth
+> **Step 1** - Compute rotation ratio between the sprocket on the motor (Sm) and the sprocket on the wheel (Sw):
 >
->      Rm:Rw = 10/25 = 2/5
-
-*Step 2*  - Compute rotation ratio between the wheel and the dome
-
-> Given by observation; The wheel turns 27 times for each complete spin of the dome
+> *Given*: **Sm** has 19 teeth and **Sw** has 25 teeth
 >
->       Rw:Rd = 1/27
-
-*Step 3** - Combine the two ratios
-
+>      Rm:Rw = 19/25
+>
+>**Step 2**  - Compute rotation ratio between the wheel and the dome
+>
+> *Given*: by observation; The wheel turns 27 times for each complete spin of the dome
+>
+>       Rw:Rd = 27/1
+>
+>**Step 3** - Combine the two ratios
+>
 >     Rm:Rd  = (Rm:Rw)(Rw:Rd)
->            = (2/5)(1/27)
->            = 2/135
->         
->     Rd:Rm = 135/2
+>            = (19/25)(27/1)
+>            = 513/25
+>     or
+>     Rd:Rm  = 25/513
 >
-> Thus:
-> * 1 turn of the motor sprocket causes 2/135 turns of the dome
-> * Or 1 turn of the dome takes 67.5 turns of the motor sprocket
-
-
-| Dome RPM     | Motor RPM        |
-|--------------|------------------|
-| 1            |  68 = 1*(135/2)  |
-| 2            | 135 = 2*(135/2)  |
-| 3            | 202 = 3*(135/2)  |
-| 4            | 270 = 4*(135/2)  |
-| 5            | 338 = 5*(135/2)  |
-*This table uses the ratio computed above to determine RPMs*
-
-
+>**Step 4** - Compute Dome RPM
+>
+>*Given*:  Rd:Rm from above and at 12 Volts the measured motor sprocket RPM is 10.5.  This can be expressed as Rm/min
+>
+>      Dome RPM = Rd/min = (Rm/min)(Rd/Rm)
+>                        = (10.5)(25/513)
+>                        = 0.51  
+>                        about a half turn of the dome each minute
+>                        or about 1 turn of the dome every two minutes
+>
+>**Final** - Dome RPM = 0.5 RPM
 
 
 **Motor**
