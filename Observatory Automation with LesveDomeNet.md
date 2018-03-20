@@ -125,8 +125,8 @@ The dome drive system is made up of a motor with a *driver* sprocket that is con
 > This illustration is taken from my [Dome Automation Deck](https://docs.google.com/presentation/d/1IsdqK1QW8nvVLX0sG8YhwG0esepRR_Ro3I8UQupZdyE/edit?usp=sharing)
 
 
-* **Sm** - Sprocket attached to motor drive shaft,  10 Teeth
-* **Sw** - Sprocket attached to 5” caster wheel used to drive the dome
+* **Sm** - Sprocket attached to motor drive shaft,  9 Teeth
+* **Sw** - Sprocket attached to 5” caster wheel used to drive the dome, 25 teeth
 * **D** - The observatory dome, 11.5 ft diameter
 * **Rm** - Rotation of motor drive shaft
 * **Rw** - Rotation of drive wheel
@@ -134,37 +134,48 @@ The dome drive system is made up of a motor with a *driver* sprocket that is con
 
 Below shows how to compute the ratio of **Rm** to **Rd** so dome speed can be computed given a certain motor speed.
 
-> **Step 1** - Compute rotation ratio between the sprocket on the motor (Sm) and the sprocket on the wheel (Sw):
+
 >
-> *Given*: **Sm** has 19 teeth and **Sw** has 25 teeth
+>     The rotation ratio of the sprocket on the motor (Sm)
+>     to the sprocket on the wheel (Sw)
+>     Given: Sm - 9 teeth, Sw - 25 teeth ()
 >
->      Rm:Rw = 19/25
+>            driven      Rw      25
+>            ------  =  ---- =  ----
+>            driver      Rm      9
+>            
+>            For each 25 turns of the motor the caster wheel turns 9 times
 >
->**Step 2**  - Compute rotation ratio between the wheel and the dome
+>      The rotation ratio between the wheel and the dome
+>      Given: As seen by observation; The wheel turns 27 times
+>             for each complete spin of the dome
 >
-> *Given*: by observation; The wheel turns 27 times for each complete spin of the dome
+>            driven      Rd      27
+>            ------  =  ---- =  ----
+>            driver      Rw      1
 >
->       Rw:Rd = 27/1
+>            For each 27 turns of the wheel the dome turns once
+>             
 >
->**Step 3** - Combine the two ratios
+>     Combine the two ratios
 >
->     Rm:Rd  = (Rm:Rw)(Rw:Rd)
->            = (19/25)(27/1)
->            = 513/25
->     or
->     Rd:Rm  = 25/513
+>            driven      Rd      25     27     675     75
+>            ------  =  ---- =  ---- * ---- = ----- = ---- = 75
+>            driver      Rm      9      1       9       1
 >
->**Step 4** - Compute Dome RPM
+>            For each 75 turns of the motor to dome turns once     
 >
->*Given*:  Rd:Rm from above and at 12 Volts the measured motor sprocket RPM is 10.5.  This can be expressed as Rm/min
+>     Compute Dome RPM using Rd:Rm from above
+>     and at 12 Volts the measured motor speed is 10.5 RPM
+>     Given the dome is larger we divide
 >
->      Dome RPM = Rd/min = (Rm/min)(Rd/Rm)
->                        = (10.5)(25/513)
->                        = 0.51  
->                        about a half turn of the dome each minute
->                        or about 1 turn of the dome every two minutes
+>             Dome RPM = (10.5 / 75)
+>                      = 0.14 RPM
 >
->**Final** - Dome RPM = 0.5 RPM
+>            The dome rotates about a tenth of a turn every minute
+>
+>     Final - Dome RPM = 0.14 RPM
+>           - it will take about 7 min to turn once
 
 
 **Motor**
