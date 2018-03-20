@@ -117,7 +117,7 @@ I am using the following encoder and cable for my azimuth sensor:
   * Order 2/10/2018 - Amazon Order Number: 114-3425971-1235442
 
 
-# Dome drive
+# Dome drive RPMs
 
 The dome drive system is made up of a motor with a *driver* sprocket that is connected by chain to a *driven* sprocket attached to a caster wheel.  The dome is resting on three caster wheels so that when one turns the dome will rotate. The following picture illustrates the setup:
 
@@ -177,6 +177,22 @@ Below shows how to compute the ratio of **Rm** to **Rd** so dome speed can be co
 >     Final - Dome RPM = 0.14 RPM
 >           - it will take about 7 min to turn once
 
+# Dome drive components
+
+**Motor Sprocket (Sm)**
+
+The sprocket that came with the motor will not work with a bike chain so I am going to get the following from [McMasters-Carr](https://www.mcmaster.com/):
+
+![](SprocketMotor.JPG)
+* [Roller Chain Sprocket
+for ANSI 40 Chain, 9 Teeth, for 5/8" Shaft Diameter](https://www.mcmaster.com/#6280k632/=1c1m9r7)
+
+**Caster Wheel Sprocket (Sw)**
+
+The guy over at [Wheeliefunbikes.com](http://wheeliefunbikes.com/) gave me an old bike sprock from his parts pile.  So I think the following is correct:
+* Number of teeth: 25
+* Old bike part
+* Fits ANSI #40 with 1/2 in pitch (this is what I believe a bike chain to be)
 
 **Motor**
 
@@ -195,21 +211,6 @@ Looking to repurpose a use motor:
 
   * [specs plate image](https://photos.app.goo.gl/ujbp5TPfqTachaE43) taken from the side of the motor
   * [full image of the motor](https://photos.app.goo.gl/x4T6hj4Hzk6cZoyE3)
-
-**Motor Sprocket (Sm)**
-
-The sprocket that came with the motor will not work with a bike chain so I am going to get the following from [McMasters-Carr](https://www.mcmaster.com/):
-
-![](SprocketMotor.JPG)
-* [Roller Chain Sprocket
-for ANSI 40 Chain, 9 Teeth, for 5/8" Shaft Diameter](https://www.mcmaster.com/#6280k632/=1c1m9r7)
-
-**Caster Wheel Sprocket (Sw)**
-
-The guy over at [Wheeliefunbikes.com](http://wheeliefunbikes.com/) gave me an old bike sprock from his parts pile.  So I think the following is correct:
-* Number of teeth: 25
-* Old bike part
-* Fits ANSI #40 with 1/2 in pitch (this is what I believe a bike chain to be)
 
 **Reference**
 
