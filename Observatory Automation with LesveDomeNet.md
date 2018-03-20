@@ -174,7 +174,7 @@ Looking to repurpose a use motor:
 | Attribute      | Value             |
 |----------------|-------------------|
 | Type           | 24A4BEPM-3F       |
-| Volts          | 130 AC or DC?  |
+| Volts          | 130 AC or DC?     |
 | HZ:            | DC, FF 1.0        |
 | A              | 0.48              |
 | HP             | 1/17              |
@@ -185,9 +185,20 @@ Looking to repurpose a use motor:
   * [specs plate image](https://photos.app.goo.gl/ujbp5TPfqTachaE43) taken from the side of the motor
   * [full image of the motor](https://photos.app.goo.gl/x4T6hj4Hzk6cZoyE3)
 
-**Drive train**
-* [motor sprocket](https://makermotor.com/sprocket-for-pn01007-and-pn01107-series/)
-* [10 tooth sprocket search](https://www.google.com/search?q=10+tooth+sprocket&rlz=1C1NHXL_enUS735US735&oq=10+tooth+sp&aqs=chrome.0.0j69i57j0l4.4410j0j4&sourceid=chrome&ie=UTF-8)
+**Motor Sprocket (Sm)**
+
+The sprocket that came with the motor will not work with a bike chain so I am going to get the following from [McMasters-Carr](https://www.mcmaster.com/):
+
+![](SprocketMotor.JPG)
+* [Roller Chain Sprocket
+for ANSI 40 Chain, 9 Teeth, for 5/8" Shaft Diameter](https://www.mcmaster.com/#6280k632/=1c1m9r7)
+
+**Caster Wheel Sprocket (Sw)**
+
+The guy over at [Wheeliefunbikes.com](http://wheeliefunbikes.com/) gave me an old bike sprock from his parts pile.  So I think the following is correct:
+* Number of teeth: 25
+* Old bike part
+* Fits ANSI #40 with 1/2 in pitch (this is what I believe a bike chain to be)
 
 **Reference**
 
@@ -195,6 +206,8 @@ Looking to repurpose a use motor:
 * Motor alternatives if things don't workout:
   * [PN00113 - 5 RPM High Torque Conveyor and Rotisserie Gear Motor 12V DC Reversible](https://makermotor.com/5-rpm-high-torque-conveyor-and-rotisserie-gear-motor-12v-dc-reversible/)
 * There is some useful information about how powerful your motor needs to be in this link. http://www.geckodrive.com/support/choosing-a-drive.html
+* [motor sprocket](https://makermotor.com/sprocket-for-pn01007-and-pn01107-series/)
+* [10 tooth sprocket search](https://www.google.com/search?q=10+tooth+sprocket&rlz=1C1NHXL_enUS735US735&oq=10+tooth+sp&aqs=chrome.0.0j69i57j0l4.4410j0j4&sourceid=chrome&ie=UTF-8)
 
 
 
