@@ -225,6 +225,11 @@ Looking to repurpose a use motor:
 
 # Miscellaneous
 
+* Circuit Simulators
+  * [electronic circuit simulator](http://www.falstad.com/circuit/) - the one that lets you "see" the current
+  * [circut lab](https://www.circuitlab.com/) - on line simulator
+  * [LTspice](http://www.linear.com/designtools/software/#LTspice)  is a high performance SPICE simulator,
+  * [List of Circuit design / analysis / simulation software](http://www.circuitstoday.com/circuit-design-and-simulation-softwares)
 * Wires:
   * I believe for the PBC I will be using `solid 20 gauge (0.32mm) hookup wire`
   * In [this video](https://www.youtube.com/watch?v=7a3dA4r8rxc) he is using `solid 30 gauge (0.25mm) rework wire`
