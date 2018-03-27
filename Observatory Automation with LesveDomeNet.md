@@ -48,12 +48,14 @@ Below are my various attempts and revisions on the electronic schema for my setu
 
 ![](ElectronicSchema1.JPG)
 
+
 ![](ElectronicSchema2.JPG)
 
 
 ![](ElectronicSchema3.JPG)
 
-** Based on Ed Plumer's Schema**
+
+**Based on Ed Plumer's Schema**
 
 ![](EdPlumerSchema.jpg)
 > Adapted from [Ed Plumer Schema](http://eplumer.blogspot.com/2010/01/observatory-gets-automated-dome.html)
